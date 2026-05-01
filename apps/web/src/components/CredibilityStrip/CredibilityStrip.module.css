@@ -1,0 +1,128 @@
+.strip {
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+  padding-bottom: clamp(3rem, 6vw, 6rem);
+  border-top: var(--border);
+  background: var(--surface);
+  position: relative;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 880px) {
+  .layout {
+    grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
+    column-gap: var(--space-8);
+    row-gap: var(--space-7);
+    align-items: start;
+  }
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  opacity: 0;
+  transform: translateY(var(--reveal-y));
+  transition:
+    opacity var(--dur-entrance) var(--ease-out-expo),
+    transform var(--dur-entrance) var(--ease-out-expo);
+}
+
+.strip[data-revealed] .head {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-display-lg);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.018em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--hairline);
+  border: var(--border);
+  border-radius: var(--r-3);
+  overflow: hidden;
+}
+
+@media (min-width: 880px) {
+  .facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-column: 1 / -1;
+  }
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--surface);
+  padding: var(--space-5) var(--space-4);
+  opacity: 0;
+  transform: translateY(calc(var(--reveal-y) * 0.85));
+  transition:
+    opacity var(--dur-entrance) var(--ease-out-expo),
+    transform var(--dur-entrance) var(--ease-out-expo);
+  transition-delay: calc(var(--fact-i, 0) * 90ms + 120ms);
+}
+
+.strip[data-revealed] .fact {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.factLabel {
+  margin: 0;
+}
+
+.factValue {
+  font-size: clamp(1.625rem, 1vw + 1.4rem, 2.125rem);
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -0.012em;
+  line-height: 1;
+}
+
+.factHint {
+  margin: 0;
+  font-size: var(--text-label);
+  color: var(--ink-3);
+  line-height: 1.5;
+}
+
+.disclaim {
+  grid-column: 1 / -1;
+  opacity: 0;
+  transform: translateY(var(--reveal-y));
+  transition:
+    opacity var(--dur-entrance) var(--ease-out-expo),
+    transform var(--dur-entrance) var(--ease-out-expo);
+  transition-delay: 480ms;
+}
+
+.strip[data-revealed] .disclaim {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.disclaimText {
+  margin: 0;
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--ink-2);
+  text-wrap: pretty;
+  max-width: 64ch;
+}

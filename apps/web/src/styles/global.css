@@ -1,0 +1,123 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Fallback for hash navigation that bypasses the JS handler (refresh,
+     back/forward). The rAF hook overrides this to 'auto' while it animates
+     so the two do not double up. */
+  scroll-behavior: smooth;
+  /* Sticky header is 56px tall; pad another 16px so the section heading
+     does not sit flush against the header underline after a hash jump. */
+  scroll-padding-top: 72px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  font-feature-settings: 'ss01', 'ss02', 'cv11';
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  font-synthesis-weight: none;
+}
+
+#root {
+  isolation: isolate;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+  border-radius: var(--r-2);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--ink-onAccent);
+}
+
+/* The page */
+.page {
+  width: 100%;
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding-inline: var(--page-pad-x);
+}
+
+/* Mono numerics */
+.mono {
+  font-family: var(--font-mono);
+  font-feature-settings: 'tnum', 'ss01';
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+
+/* Spec label — small, tracked, uppercase, restrained */
+.label {
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.label-mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: 500;
+  letter-spacing: var(--tracking-micro);
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* Subtle paper texture (very low intensity, instrument feel) */
+.surface-grain {
+  background-image:
+    radial-gradient(circle at 1px 1px, oklch(0.5 0.012 80 / 0.05) 1px, transparent 0);
+  background-size: 22px 22px;
+}

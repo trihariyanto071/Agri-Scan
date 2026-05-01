@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-01T00:00:00Z",
+  "title": "Design System: Agri-Scan",
+  "extensions": {
+    "colorMeta": {
+      "surface": {
+        "role": "neutral",
+        "displayName": "Limestone Tinted Stone",
+        "canonical": "oklch(0.965 0.005 82)",
+        "tonalRamp": [
+          "oklch(0.20 0.012 85)",
+          "oklch(0.32 0.010 85)",
+          "oklch(0.46 0.010 85)",
+          "oklch(0.60 0.008 84)",
+          "oklch(0.72 0.008 84)",
+          "oklch(0.84 0.007 83)",
+          "oklch(0.92 0.006 82)",
+          "oklch(0.965 0.005 82)"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Limestone Sunken",
+        "canonical": "oklch(0.935 0.006 82)",
+        "tonalRamp": [
+          "oklch(0.18 0.012 85)",
+          "oklch(0.30 0.011 85)",
+          "oklch(0.44 0.010 84)",
+          "oklch(0.58 0.009 83)",
+          "oklch(0.70 0.008 83)",
+          "oklch(0.82 0.007 82)",
+          "oklch(0.90 0.006 82)",
+          "oklch(0.935 0.006 82)"
+        ]
+      },
+      "surface-sunk": {
+        "role": "neutral",
+        "displayName": "Limestone Deep",
+        "canonical": "oklch(0.905 0.007 80)",
+        "tonalRamp": [
+          "oklch(0.18 0.014 84)",
+          "oklch(0.30 0.012 83)",
+          "oklch(0.42 0.011 82)",
+          "oklch(0.54 0.010 81)",
+          "oklch(0.66 0.009 81)",
+          "oklch(0.78 0.008 80)",
+          "oklch(0.86 0.008 80)",
+          "oklch(0.905 0.007 80)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Field Ink",
+        "canonical": "oklch(0.185 0.018 92)",
+        "tonalRamp": [
+          "oklch(0.185 0.018 92)",
+          "oklch(0.30 0.016 90)",
+          "oklch(0.42 0.014 88)",
+          "oklch(0.55 0.012 86)",
+          "oklch(0.68 0.010 85)",
+          "oklch(0.80 0.008 84)",
+          "oklch(0.90 0.006 83)",
+          "oklch(0.96 0.004 82)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Field Ink Mid",
+        "canonical": "oklch(0.40 0.014 88)",
+        "tonalRamp": [
+          "oklch(0.18 0.018 92)",
+          "oklch(0.28 0.016 90)",
+          "oklch(0.40 0.014 88)",
+          "oklch(0.52 0.012 87)",
+          "oklch(0.64 0.010 86)",
+          "oklch(0.76 0.008 85)",
+          "oklch(0.86 0.006 84)",
+          "oklch(0.94 0.005 83)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Field Ink Soft",
+        "canonical": "oklch(0.58 0.012 86)",
+        "tonalRamp": [
+          "oklch(0.20 0.018 92)",
+          "oklch(0.30 0.016 90)",
+          "oklch(0.42 0.014 88)",
+          "oklch(0.58 0.012 86)",
+          "oklch(0.70 0.010 85)",
+          "oklch(0.80 0.008 84)",
+          "oklch(0.90 0.006 83)",
+          "oklch(0.96 0.005 82)"
+        ]
+      },
+      "ink-on-accent": {
+        "role": "neutral",
+        "displayName": "Field Ink on Accent",
+        "canonical": "oklch(0.985 0.004 82)",
+        "tonalRamp": [
+          "oklch(0.20 0.018 92)",
+          "oklch(0.32 0.016 90)",
+          "oklch(0.46 0.014 88)",
+          "oklch(0.60 0.012 86)",
+          "oklch(0.74 0.010 85)",
+          "oklch(0.86 0.008 84)",
+          "oklch(0.94 0.006 83)",
+          "oklch(0.985 0.004 82)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Limestone Hairline",
+        "canonical": "oklch(0.86 0.008 85)",
+        "tonalRamp": [
+          "oklch(0.20 0.014 88)",
+          "oklch(0.32 0.013 87)",
+          "oklch(0.46 0.012 86)",
+          "oklch(0.60 0.011 85)",
+          "oklch(0.72 0.010 85)",
+          "oklch(0.82 0.009 85)",
+          "oklch(0.86 0.008 85)",
+          "oklch(0.93 0.006 84)"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Limestone Hairline Strong",
+        "canonical": "oklch(0.78 0.010 85)",
+        "tonalRamp": [
+          "oklch(0.20 0.014 88)",
+          "oklch(0.32 0.013 87)",
+          "oklch(0.46 0.012 86)",
+          "oklch(0.60 0.011 86)",
+          "oklch(0.70 0.010 85)",
+          "oklch(0.78 0.010 85)",
+          "oklch(0.86 0.008 85)",
+          "oklch(0.92 0.007 84)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Soil Terra Rust",
+        "canonical": "oklch(0.58 0.17 45)",
+        "tonalRamp": [
+          "oklch(0.18 0.06 42)",
+          "oklch(0.28 0.10 42)",
+          "oklch(0.38 0.13 43)",
+          "oklch(0.46 0.14 42)",
+          "oklch(0.58 0.17 45)",
+          "oklch(0.70 0.13 50)",
+          "oklch(0.82 0.08 55)",
+          "oklch(0.92 0.04 60)"
+        ]
+      },
+      "accent-deep": {
+        "role": "primary",
+        "displayName": "Soil Terra Deep",
+        "canonical": "oklch(0.46 0.14 42)",
+        "tonalRamp": [
+          "oklch(0.16 0.05 42)",
+          "oklch(0.26 0.09 42)",
+          "oklch(0.36 0.12 42)",
+          "oklch(0.46 0.14 42)",
+          "oklch(0.56 0.16 44)",
+          "oklch(0.66 0.13 48)",
+          "oklch(0.80 0.08 55)",
+          "oklch(0.90 0.04 60)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Soil Terra Tint",
+        "canonical": "oklch(0.92 0.04 60)",
+        "tonalRamp": [
+          "oklch(0.20 0.06 50)",
+          "oklch(0.34 0.08 52)",
+          "oklch(0.48 0.10 55)",
+          "oklch(0.62 0.10 58)",
+          "oklch(0.74 0.08 60)",
+          "oklch(0.84 0.06 60)",
+          "oklch(0.92 0.04 60)",
+          "oklch(0.96 0.02 60)"
+        ]
+      },
+      "moss": {
+        "role": "tertiary",
+        "displayName": "Healthy Moss",
+        "canonical": "oklch(0.55 0.09 145)",
+        "tonalRamp": [
+          "oklch(0.18 0.04 145)",
+          "oklch(0.28 0.06 145)",
+          "oklch(0.40 0.08 145)",
+          "oklch(0.55 0.09 145)",
+          "oklch(0.68 0.08 145)",
+          "oklch(0.80 0.06 145)",
+          "oklch(0.88 0.04 145)",
+          "oklch(0.94 0.025 145)"
+        ]
+      },
+      "moss-soft": {
+        "role": "tertiary",
+        "displayName": "Healthy Moss Tint",
+        "canonical": "oklch(0.92 0.03 145)",
+        "tonalRamp": [
+          "oklch(0.22 0.04 145)",
+          "oklch(0.34 0.06 145)",
+          "oklch(0.48 0.07 145)",
+          "oklch(0.62 0.06 145)",
+          "oklch(0.76 0.05 145)",
+          "oklch(0.86 0.04 145)",
+          "oklch(0.92 0.03 145)",
+          "oklch(0.97 0.015 145)"
+        ]
+      },
+      "sulphur": {
+        "role": "tertiary",
+        "displayName": "Uncertain Sulphur",
+        "canonical": "oklch(0.74 0.13 95)",
+        "tonalRamp": [
+          "oklch(0.20 0.05 92)",
+          "oklch(0.32 0.08 93)",
+          "oklch(0.46 0.10 94)",
+          "oklch(0.58 0.12 95)",
+          "oklch(0.74 0.13 95)",
+          "oklch(0.84 0.10 95)",
+          "oklch(0.90 0.08 95)",
+          "oklch(0.94 0.06 95)"
+        ]
+      },
+      "sulphur-soft": {
+        "role": "tertiary",
+        "displayName": "Uncertain Sulphur Tint",
+        "canonical": "oklch(0.94 0.06 95)",
+        "tonalRamp": [
+          "oklch(0.22 0.05 92)",
+          "oklch(0.34 0.07 93)",
+          "oklch(0.48 0.08 94)",
+          "oklch(0.62 0.08 94)",
+          "oklch(0.76 0.07 95)",
+          "oklch(0.86 0.07 95)",
+          "oklch(0.94 0.06 95)",
+          "oklch(0.97 0.03 95)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero declaration. One per page. The terra-rust period is the accent moment."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles in CredibilityStrip and PageFooter."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Result-panel classification line. Anchors the demo widget."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Subhead, action items, disclaimer. Capped at 50–65ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Eyebrows, fact-cell labels, kicker text. Tracked uppercase."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Numerics with units. Tabular numerals via tnum + ss01."
+      }
+    },
+    "shadows": [
+      {
+        "name": "demo-frame-lift",
+        "value": "0 1px 0 oklch(1 0 0 / 0.4) inset, 0 1px 1px oklch(0 0 0 / 0.025), 0 24px 48px -32px oklch(0.18 0.02 90 / 0.18)",
+        "purpose": "Reserved for the ScanDemo frame. Only lifted surface in the system."
+      },
+      {
+        "name": "leaf-drop",
+        "value": "drop-shadow(0 6px 12px oklch(0.18 0.02 90 / 0.16))",
+        "purpose": "Filter applied to the leaf SVG inside the preview. Anchors leaf in scan grid."
+      },
+      {
+        "name": "accent-pill-halo",
+        "value": "0 0 0 3px color-mix(in oklch, oklch(0.58 0.17 45) 22%, transparent)",
+        "purpose": "Status-pill dot halo. Tiny and bound, never decorative."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-quart",
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Default ease for state changes (hover, focus, transitions)."
+      },
+      {
+        "name": "ease-out-quint",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Slightly snappier alternative for confidence-bar fill."
+      },
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrance choreography. The page-load stagger curve."
+      },
+      {
+        "name": "dur-fast",
+        "value": "140ms",
+        "purpose": "Hover, focus, instant feedback."
+      },
+      {
+        "name": "dur-base",
+        "value": "220ms",
+        "purpose": "State transitions — chip select, nav-link underline."
+      },
+      {
+        "name": "dur-slow",
+        "value": "420ms",
+        "purpose": "Result reveal, lesion fade-in, healthy mark."
+      },
+      {
+        "name": "dur-entrance",
+        "value": "720ms",
+        "purpose": "Hero entrance per element. Scroll-reveal lift on credibility + footer."
+      },
+      {
+        "name": "reveal-y",
+        "value": "14px",
+        "purpose": "translateY distance for entrance lifts."
+      }
+    ],
+    "breakpoints": [
+      { "name": "mobile-narrow", "value": "360px" },
+      { "name": "mobile",        "value": "414px" },
+      { "name": "tablet",        "value": "820px" },
+      { "name": "section-desk",  "value": "880px" },
+      { "name": "desktop",       "value": "1024px" },
+      { "name": "desktop-wide",  "value": "1280px" },
+      { "name": "page-max",      "value": "1320px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The hero CTA. Field Ink fill, terra-rust hover, arrow icon that slides 3px right.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><span>Coba di kebunmu</span><svg viewBox=\"0 0 16 16\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"M3 8 H 12 M 8.5 4 L 12.5 8 L 8.5 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; background: oklch(0.185 0.018 92); color: oklch(0.985 0.004 82); padding: 14px 22px; border: 0; border-radius: 6px; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; font-weight: 500; font-size: 0.9375rem; letter-spacing: -0.005em; cursor: pointer; transition: background 220ms cubic-bezier(0.25, 1, 0.5, 1), transform 220ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-primary svg { transition: transform 220ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-primary:hover { background: oklch(0.46 0.14 42); transform: translateY(-1px); } .ds-btn-primary:hover svg { transform: translateX(3px); } .ds-btn-primary:active { transform: translateY(0); } .ds-btn-primary:focus-visible { outline: 2px solid oklch(0.58 0.17 45); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Text Link",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Underlined text-link partner to the primary CTA. Hairline-strong baseline, never an icon.",
+      "html": "<a href=\"#metode\" class=\"ds-btn-secondary\">Lihat metode model</a>",
+      "css": ".ds-btn-secondary { position: relative; display: inline-block; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; font-size: 0.9375rem; color: oklch(0.40 0.014 88); padding: 4px 2px; border-bottom: 1px solid oklch(0.78 0.010 85); text-decoration: none; transition: color 140ms cubic-bezier(0.25, 1, 0.5, 1), border-color 140ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-secondary:hover { color: oklch(0.185 0.018 92); border-color: oklch(0.185 0.018 92); } .ds-btn-secondary:focus-visible { outline: 2px solid oklch(0.58 0.17 45); outline-offset: 4px; border-radius: 4px; }"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "status-pill",
+      "description": "Header beta indicator. Pulsing dot + tracked label + mono version. Read-only signal.",
+      "html": "<span class=\"ds-status-pill\"><span class=\"ds-status-dot\"></span><span class=\"ds-status-label\">Beta</span><span class=\"ds-status-sep\">·</span><span class=\"ds-status-version\">model v0.3</span></span>",
+      "css": ".ds-status-pill { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px 4px 8px; border: 1px solid oklch(0.86 0.008 85); border-radius: 999px; background: oklch(0.935 0.006 82); font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; font-size: 0.7188rem; } .ds-status-dot { width: 6px; height: 6px; border-radius: 50%; background: oklch(0.58 0.17 45); box-shadow: 0 0 0 3px color-mix(in oklch, oklch(0.58 0.17 45) 22%, transparent); } .ds-status-label { font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.40 0.014 88); } .ds-status-sep { color: oklch(0.58 0.012 86); } .ds-status-version { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; color: oklch(0.40 0.014 88); font-feature-settings: 'tnum', 'ss01'; }"
+    },
+    {
+      "name": "Sample Chip",
+      "kind": "chip",
+      "refersTo": "sample-chip",
+      "description": "Radio-group selector for the demo. Active state uses full border + inset shadow + tick mark — no side-stripe.",
+      "html": "<button class=\"ds-chip\" type=\"button\" role=\"radio\" aria-checked=\"true\" data-active=\"true\"><span class=\"ds-chip-glyph\" aria-hidden=\"true\"><svg viewBox=\"0 0 32 32\" width=\"22\" height=\"22\"><path d=\"M16 3 C 9 6 5 12 5 18 C 5 24 10 29 16 29 C 22 29 27 24 27 18 C 27 12 23 6 16 3 Z\" fill=\"oklch(0.58 0.17 45)\" opacity=\"0.85\"/></svg></span><span class=\"ds-chip-text\"><span class=\"ds-chip-crop\">Cabai</span><span class=\"ds-chip-scientific\">Capsicum annuum</span></span><span class=\"ds-chip-tick\" aria-hidden=\"true\"><svg viewBox=\"0 0 12 12\" width=\"11\" height=\"11\"><path d=\"M2 6 L 5 9 L 10 3\" stroke=\"oklch(0.58 0.17 45)\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></button>",
+      "css": ".ds-chip { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; padding: 12px 10px 12px 12px; background: oklch(0.965 0.005 82); border: 1px solid oklch(0.86 0.008 85); border-radius: 6px; text-align: left; cursor: pointer; transition: border-color 140ms cubic-bezier(0.25, 1, 0.5, 1), transform 140ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-chip:hover { border-color: oklch(0.78 0.010 85); } .ds-chip[data-active=\"true\"] { border-color: oklch(0.185 0.018 92); box-shadow: 0 0 0 1px oklch(0.185 0.018 92) inset; } .ds-chip-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; } .ds-chip-crop { font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; font-size: 0.9375rem; font-weight: 500; color: oklch(0.185 0.018 92); letter-spacing: -0.005em; } .ds-chip-scientific { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; color: oklch(0.58 0.012 86); font-style: italic; } .ds-chip:focus-visible { outline: 2px solid oklch(0.58 0.17 45); outline-offset: 2px; }"
+    },
+    {
+      "name": "Confidence Bar",
+      "kind": "custom",
+      "refersTo": "confidence-bar-track",
+      "description": "Result-panel progress meter. Mono % at right, animated fill, 4 vertical ticks at 20/40/60/80%.",
+      "html": "<div class=\"ds-conf\"><div class=\"ds-conf-head\"><span class=\"ds-conf-label\">Tingkat keyakinan</span><span class=\"ds-conf-value\">78%</span></div><div class=\"ds-conf-track\" role=\"progressbar\" aria-valuenow=\"78\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-label=\"Tingkat keyakinan 78 persen, terdeteksi penyakit\"><div class=\"ds-conf-fill\" style=\"width: 78%\"></div><div class=\"ds-conf-ticks\"><span style=\"left: 20%\"></span><span style=\"left: 40%\"></span><span style=\"left: 60%\"></span><span style=\"left: 80%\"></span></div></div><p class=\"ds-conf-help\"><span class=\"ds-mono\">Terdeteksi penyakit</span> · ambang minimum keyakinan: <span class=\"ds-mono\">60%</span></p></div>",
+      "css": ".ds-conf { display: flex; flex-direction: column; gap: 8px; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; } .ds-conf-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; } .ds-conf-label { font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.58 0.012 86); } .ds-conf-value { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.625rem; font-weight: 500; letter-spacing: -0.01em; color: oklch(0.58 0.17 45); font-feature-settings: 'tnum', 'ss01'; } .ds-conf-track { position: relative; height: 8px; border-radius: 999px; background: oklch(0.905 0.007 80); border: 1px solid oklch(0.86 0.008 85); overflow: hidden; } .ds-conf-fill { position: absolute; inset: 0 auto 0 0; background: oklch(0.58 0.17 45); border-radius: 999px; transform-origin: left center; animation: dsConfFill 720ms cubic-bezier(0.22, 1, 0.36, 1) both; } @keyframes dsConfFill { from { transform: scaleX(0); } to { transform: scaleX(1); } } .ds-conf-ticks { position: absolute; inset: 0; pointer-events: none; } .ds-conf-ticks span { position: absolute; top: 0; bottom: 0; width: 1px; background: oklch(0.84 0.008 85 / 0.7); } .ds-conf-help { margin: 0; font-size: 0.8125rem; color: oklch(0.58 0.012 86); line-height: 1.5; } .ds-mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }"
+    },
+    {
+      "name": "Scan Demo Frame",
+      "kind": "card",
+      "refersTo": "scan-frame",
+      "description": "The signature container. Almanac plate frame: Limestone Sunken background, hairline border, paper-grain overlay, soft ambient lift.",
+      "html": "<article class=\"ds-frame\"><header class=\"ds-frame-head\"><div class=\"ds-frame-title\"><span class=\"ds-frame-kicker\">Pratinjau</span><span class=\"ds-frame-sep\"></span><span class=\"ds-frame-kicker\">Entri 03 · Sampel terkurasi</span></div><span class=\"ds-frame-live\"><span class=\"ds-frame-livedot\"></span><span class=\"ds-mono\">live</span></span></header><div class=\"ds-frame-body\">[ chips, preview, result panel here ]</div></article>",
+      "css": ".ds-frame { position: relative; background: oklch(0.935 0.006 82); border: 1px solid oklch(0.86 0.008 85); border-radius: 10px; overflow: hidden; box-shadow: 0 1px 0 oklch(1 0 0 / 0.4) inset, 0 1px 1px oklch(0 0 0 / 0.025), 0 24px 48px -32px oklch(0.18 0.02 90 / 0.18); font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; } .ds-frame::before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(circle at 1px 1px, oklch(0.5 0.012 80 / 0.05) 1px, transparent 0); background-size: 22px 22px; z-index: 0; } .ds-frame-head { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid oklch(0.86 0.008 85); background: color-mix(in oklch, oklch(0.965 0.005 82) 65%, transparent); } .ds-frame-title { display: inline-flex; align-items: center; gap: 10px; } .ds-frame-kicker { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.10em; text-transform: uppercase; color: oklch(0.40 0.014 88); } .ds-frame-sep { width: 4px; height: 4px; border-radius: 50%; background: oklch(0.78 0.010 85); } .ds-frame-live { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px; border: 1px solid oklch(0.86 0.008 85); border-radius: 999px; background: oklch(0.965 0.005 82); font-size: 0.7188rem; color: oklch(0.40 0.014 88); } .ds-frame-livedot { width: 6px; height: 6px; border-radius: 50%; background: oklch(0.55 0.09 145); position: relative; } .ds-frame-body { position: relative; z-index: 1; padding: 24px; min-height: 80px; color: oklch(0.58 0.012 86); }"
+    },
+    {
+      "name": "Fact Cell",
+      "kind": "card",
+      "refersTo": "fact-cell",
+      "description": "Credibility-strip stat. Mono label + large mono value + body hint. Count-up on enter.",
+      "html": "<div class=\"ds-fact\"><dt class=\"ds-fact-label\">Gambar pelatihan</dt><dd class=\"ds-fact-value\">12.450</dd><p class=\"ds-fact-hint\">gambar berlabel</p></div>",
+      "css": ".ds-fact { display: flex; flex-direction: column; gap: 8px; background: oklch(0.965 0.005 82); padding: 24px 16px; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; } .ds-fact-label { margin: 0; font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.10em; text-transform: uppercase; color: oklch(0.40 0.014 88); } .ds-fact-value { margin: 0; font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.875rem; font-weight: 500; color: oklch(0.185 0.018 92); letter-spacing: -0.012em; line-height: 1; font-feature-settings: 'tnum', 'ss01'; } .ds-fact-hint { margin: 0; font-size: 0.8125rem; color: oklch(0.58 0.012 86); line-height: 1.5; }"
+    },
+    {
+      "name": "Footer Email Field",
+      "kind": "input",
+      "refersTo": "footer-input",
+      "description": "Dark-surface email input + terra-rust submit. Used on the waitlist CTA.",
+      "html": "<form class=\"ds-form\"><label class=\"ds-form-field\"><span class=\"ds-form-label\">Email</span><input type=\"email\" class=\"ds-form-input\" placeholder=\"kamu@kebunmu.id\" autocomplete=\"email\"/></label><button type=\"submit\" class=\"ds-form-submit\">Daftar tunggu</button></form>",
+      "css": ".ds-form { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: end; padding: 24px; background: oklch(0.185 0.018 92); border-radius: 10px; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; } .ds-form-field { display: flex; flex-direction: column; gap: 6px; } .ds-form-label { font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.78 0.02 80); } .ds-form-input { width: 100%; background: oklch(0.24 0.018 90); color: oklch(0.985 0.004 82); border: 1px solid oklch(0.34 0.018 90); border-radius: 6px; padding: 12px 14px; font: inherit; font-size: 0.9375rem; transition: border-color 140ms cubic-bezier(0.25, 1, 0.5, 1), background 140ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-form-input::placeholder { color: oklch(0.62 0.012 86); } .ds-form-input:focus { outline: none; border-color: oklch(0.58 0.17 45); background: oklch(0.28 0.02 90); } .ds-form-input:focus-visible { outline: 2px solid oklch(0.58 0.17 45); outline-offset: 2px; } .ds-form-submit { background: oklch(0.58 0.17 45); color: oklch(0.99 0.005 80); border: 0; border-radius: 6px; padding: 12px 22px; font-weight: 500; font-size: 0.9375rem; letter-spacing: -0.005em; cursor: pointer; transition: background 220ms cubic-bezier(0.25, 1, 0.5, 1), transform 220ms cubic-bezier(0.25, 1, 0.5, 1); } .ds-form-submit:hover { background: oklch(0.46 0.14 42); transform: translateY(-1px); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Almanac",
+    "overview": "Agri-Scan is dressed not as an app but as an agricultural almanac borrowed into the field — paged, dated, indexed, with marginalia where the science is still arguing with itself. The visual language sits between an Old Farmer's Almanac and a Linear changelog: warm-stone paper surfaces, hairline rule-lines, mono numerals as plate identifiers, restrained ink-mark accent, no decoration that doesn't carry information. The page must read at 09:00 in the kebun cabai, on a 5,5-inch HP under high ambient light, sambil tangan kotor. Calm in the gallery, legible in the sun, indexed enough that a penyuluh flips to 'Cabai · Anthracnose' the way they flip to 'Padi · April'.\n\nThe system is committed to presisi, lapangan, jujur (precision, field-ready, honest), but reframes the brand object: not 'the instrument the farmer carries' but 'the compendium the farmer consults'. Calibrated honesty becomes native to the form — almanacs are expected to qualify, revise, and note regional variation. Nobody buys an almanac that claims 99%.\n\nIt rejects four saturated visual lanes — SaaS landing-page klise, stock-photo agriculture, AI-hype cyberpunk, and Dinas Pertanian / Kementan brosur aesthetics. The aesthetic family is editorial agricultural compendium, not instrument-product-page, not magazine-glossy, not bureaucratic-bulletin.",
+    "keyCharacteristics": [
+      "Publication-frame, not product-frame. Masthead in lieu of marketing header; dated section openers; plate-numbered entries; colophon-style footer with edition and dataset citation.",
+      "Restrained color, with one ink mark. Warm-stone neutrals carry the surface as paper; the terra-rust accent is repositioned as the almanac's printed ink at ≤10% of any rendered screen. Moss and sulphur stay semantic data colors, never chrome.",
+      "Single committed grotesk, cast editorially. Geist + Geist Mono used as masthead + plate identifiers + tabular numerics, not as UI eyebrows.",
+      "Hairlines as rule-lines. 1px lines and tonal layering reframed as a publication's house rules: mastheads, fact-cell dividers, dotted leaders to plate numbers.",
+      "Idle is 'the page is open, the eye is travelling'. The demo scan-line reads as the almanac's reading-line, not a sensor sweep.",
+      "Mobile-first as substance: the 360-px composition is the design; desktop is the spread, with marginalia in the gutter and the plate index in the right margin."
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "The terra-rust accent appears on ≤10% of any rendered screen. Its rarity is the point. It earns three uses on the hero (period, CTA hover, atmospheric wash) and one in the demo (active-chip tick + confidence bar of an infected reading). Anything more reads as marketing.",
+        "section": "colors"
+      },
+      {
+        "name": "The Semantic-Not-Chrome Rule",
+        "body": "Moss and sulphur are reserved for data — the state of a reading. They never appear as decoration, button color, divider, or background. If you want green chrome, you don't.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Pure-Black-No-Pure-White Rule",
+        "body": "Every neutral carries 0.005–0.018 chroma toward the accent's hue (~85°). #000 and #fff are absent from the system. Compare swatches in OKLCH lightness at fixed hue, never in HSL.",
+        "section": "colors"
+      },
+      {
+        "name": "The One-Family Rule",
+        "body": "Geist + Geist Mono is the entire type system. No editorial serif, no display-only-display, no humanist-warm-sans inserted 'for warmth'. Warmth is achieved through copy voice and the Stone-and-Soil palette, not through type pairings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono-Means-Data Rule",
+        "body": "Mono is reserved for values that have units. 78%, 12.450, ~700 ms, 2026-04-28, model v0.3. It never appears as decoration, headline, or body prose.",
+        "section": "typography"
+      },
+      {
+        "name": "The Period-As-Accent Rule",
+        "body": "The hero headline ends in a period in terra-rust. The mark is structural, not ornamental: it asserts that the question has an answer, and the rest of the page is the apparatus that produces it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline-Over-Shadow Rule",
+        "body": "Depth is conveyed by 1px hairlines and tonal step-down, not by shadows. Cards do not bloom. The exception is the ScanDemo frame, which earns its shadow because it is the page's signature object.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Bound-Blur Rule",
+        "body": "Backdrop-filter is permitted on exactly two surfaces: the sticky header and the ROI badge inside the preview. Both are functional. Never decorative. Never glassmorphism.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use OKLCH for every color decision. If a value isn't in OKLCH, convert before committing. Compare lightness at fixed hue, never in HSL.",
+      "Do keep the Soil Terra Rust accent at ≤10% of any rendered screen.",
+      "Do ship Geist + Geist Mono only. If you reach for a serif for 'warmth', reach for the Stone-and-Soil palette and copy voice instead.",
+      "Do lead numerics with mono and a unit. 78%, 12.450 gambar, ~700 ms, model v0.3.",
+      "Do ship hairlines (1px exactly) for dividers and card edges. If invisible, step to hairline-strong; never increase the width.",
+      "Do sequence the page-load entrance once, with 80–110ms stagger and 720ms ease-out-expo per element.",
+      "Do disable all decorative motion under prefers-reduced-motion: reduce.",
+      "Do scan-grid every leaf preview. The grid is the credibility cue."
+    ],
+    "donts": [
+      "Don't use #000 or #fff anywhere in the system. Tinted Field Ink and Limestone Tinted Stone replace them.",
+      "Don't ship gradient text via background-clip: text. Headline emphasis comes from weight, scale, or the terra-rust period.",
+      "Don't ship the SaaS landing-page template kontemporer (gradient ungu/biru, hero-metric template, 3-card icon grid, 'Trusted by' logo strip, dashboard-mockup-on-tilt).",
+      "Don't lean on stock-photo agriculture clichés (petani tersenyum di golden hour, tangan menggenggam tanah, ilustrasi flat leaf-icon, brosur Dinas Pertanian / Kementan layout).",
+      "Don't drift into government-portal feel (banner slider berlapis, palet biru-kuning, blok teks padat, navigasi rakus).",
+      "Don't ship AI-hype aesthetic (neon green on black, particle network diagram, glowing node, glitch text, 'powered by AI' badges).",
+      "Don't use side-stripe borders (border-left / border-right greater than 1px as a colored accent).",
+      "Don't use glassmorphism as decoration. Backdrop-blur is permitted only on the sticky header and the preview ROI badge.",
+      "Don't stack cards inside cards. The Scan Frame is the only lifted surface; everything inside it is flat.",
+      "Don't use moss or sulphur as chrome. They are data colors — they describe the state of a scan.",
+      "Don't use em dashes (—) in copy. Use commas, colons, semicolons, periods, or parentheses.",
+      "Don't introduce a second type family for 'warmth', 'elegance', or 'editorial flavor'. Geist + Geist Mono is the system."
+    ]
+  }
+}

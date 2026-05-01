@@ -1,0 +1,104 @@
+:root {
+  /* Color — tinted neutrals (warm stone) */
+  --surface:        oklch(0.965 0.005 82);
+  --surface-2:      oklch(0.935 0.006 82);
+  --surface-sunk:   oklch(0.905 0.007 80);
+
+  /* Ink */
+  --ink:            oklch(0.185 0.018 92);
+  --ink-2:          oklch(0.40 0.014 88);
+  --ink-3:          oklch(0.58 0.012 86);
+  --ink-onAccent:   oklch(0.985 0.004 82);
+
+  /* Hairlines & dividers */
+  --hairline:       oklch(0.86 0.008 85);
+  --hairline-strong: oklch(0.78 0.010 85);
+
+  /* Accent — terra rust (≤10% canvas) */
+  --accent:         oklch(0.58 0.17 45);
+  --accent-deep:    oklch(0.46 0.14 42);
+  --accent-soft:    oklch(0.92 0.04 60);
+
+  /* Semantic — used as data only, not chrome */
+  --moss:           oklch(0.55 0.09 145);
+  --moss-soft:      oklch(0.92 0.03 145);
+  --sulphur:        oklch(0.74 0.13 95);
+  --sulphur-soft:   oklch(0.94 0.06 95);
+
+  /* Type */
+  --font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --text-display-xl: clamp(2.625rem, 1.6rem + 4.2vw, 6rem);   /* 42 → 96 */
+  --text-display-lg: clamp(1.875rem, 1.3rem + 2.4vw, 3.5rem);
+  --text-h2:         clamp(1.375rem, 1.1rem + 1.1vw, 2rem);
+  --text-h3:         1.1875rem;
+  --text-body:       1.0625rem; /* 17px */
+  --text-body-sm:    0.9375rem;
+  --text-label:      0.8125rem;
+  --text-micro:      0.7188rem;
+
+  --leading-display: 0.96;
+  --leading-tight:   1.18;
+  --leading-body:    1.55;
+  --leading-snug:    1.4;
+
+  /* Tracking */
+  --tracking-display: -0.022em;
+  --tracking-h2:      -0.012em;
+  --tracking-label:   0.06em;
+  --tracking-micro:   0.10em;
+
+  /* Spacing — 8px base, varied for rhythm (no monotonic 4-step) */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  /* Layout */
+  --page-pad-x: clamp(1.25rem, 3.5vw, 4rem);
+  --page-max:   1320px;
+
+  /* Radii — instrument feel, not pillowy */
+  --r-1: 2px;
+  --r-2: 4px;
+  --r-3: 6px;
+  --r-4: 10px;
+
+  /* Borders */
+  --border: 1px solid var(--hairline);
+  --border-strong: 1px solid var(--hairline-strong);
+
+  /* Motion — exponential ease-outs (no bounce, no elastic) */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+
+  --dur-fast:   140ms;
+  --dur-base:   220ms;
+  --dur-slow:   420ms;
+  --dur-entrance: 720ms;
+
+  /* Reveal — translateY distance for entrance lifts */
+  --reveal-y: 14px;
+
+  /* Focus */
+  --focus-ring: 2px solid var(--accent);
+  --focus-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+    --dur-entrance: 0ms;
+    --reveal-y: 0px;
+  }
+}

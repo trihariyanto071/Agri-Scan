@@ -1,0 +1,328 @@
+.hero {
+  position: relative;
+  padding-top: clamp(2.25rem, 4vw + 1rem, 5.5rem);
+  padding-bottom: clamp(3rem, 6vw + 1rem, 7rem);
+  overflow: hidden;
+}
+
+/* Entrance choreography — runs once on mount.
+   Reduced-motion: --dur-entrance and --reveal-y collapse to 0 (tokens.css). */
+@keyframes heroLift {
+  from {
+    opacity: 0;
+    transform: translateY(var(--reveal-y));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFrame {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--reveal-y) * 1.4)) scale(0.978);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes glowIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes periodPop {
+  from {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.hero::before {
+  animation: glowIn 1200ms var(--ease-out-quart) both;
+  animation-delay: 200ms;
+}
+
+.hero::before {
+  /* Calibrated tint — instrument paper warmth, very subtle */
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(140% 80% at 90% 10%,
+      color-mix(in oklch, var(--accent-soft) 22%, transparent),
+      transparent 55%),
+    radial-gradient(120% 70% at 0% 90%,
+      color-mix(in oklch, var(--moss-soft) 24%, transparent),
+      transparent 60%);
+  z-index: 0;
+}
+
+.layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-7);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 4vw, 5.5rem);
+    align-items: center;
+  }
+}
+
+.copy {
+  max-width: 36rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 var(--space-5);
+  color: var(--ink-2);
+  animation: heroLift var(--dur-entrance) var(--ease-out-expo) both;
+  animation-delay: 80ms;
+}
+
+.eyebrowDot {
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  background: var(--surface);
+}
+
+.headline {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--text-display-xl);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  color: var(--ink);
+  text-wrap: balance;
+  animation: heroLift var(--dur-entrance) var(--ease-out-expo) both;
+  animation-delay: 160ms;
+}
+
+.periodWrap {
+  position: relative;
+  display: inline-block;
+  vertical-align: baseline;
+  cursor: help;
+}
+
+/* Expand hover hit area beyond the dot glyph itself,
+   without affecting layout or sibling word spacing. */
+.periodWrap::before {
+  content: '';
+  position: absolute;
+  inset: -10px -8px;
+  pointer-events: auto;
+}
+
+.period {
+  color: var(--accent);
+  display: inline-block;
+  position: relative;
+  transform-origin: 60% 80%;
+  animation: periodPop 540ms var(--ease-out-expo) both;
+  animation-delay: 720ms;
+}
+
+.marginNote {
+  position: absolute;
+  left: calc(100% + 14px);
+  bottom: 0.18em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition:
+    opacity var(--dur-base) var(--ease-out-quart),
+    transform var(--dur-base) var(--ease-out-quart);
+}
+
+.marginRule {
+  width: 22px;
+  height: 1px;
+  background: var(--hairline-strong);
+  flex: none;
+}
+
+.marginText {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 0;
+  color: var(--ink-3);
+  line-height: 1.2;
+  text-transform: none;
+}
+
+.marginEd {
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  font-style: normal;
+  color: var(--accent-deep);
+  margin-right: 4px;
+}
+
+.periodWrap:hover .marginNote,
+.periodWrap:focus-within .marginNote {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* On narrow viewports the headline scale is too tight for marginalia.
+   Keep the period; hide the editorial note. */
+@media (max-width: 880px) {
+  .marginNote { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marginNote {
+    transition: opacity var(--dur-fast) linear;
+    transform: none;
+  }
+}
+
+.subhead {
+  margin: var(--space-5) 0 0;
+  font-size: clamp(1.0625rem, 0.4vw + 1rem, 1.25rem);
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 34rem;
+  text-wrap: pretty;
+  animation: heroLift var(--dur-entrance) var(--ease-out-expo) both;
+  animation-delay: 280ms;
+}
+
+.subheadBreak {
+  display: block;
+  margin-top: 0.5em;
+  color: var(--ink-2);
+}
+
+.cta {
+  margin-top: var(--space-6);
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+  animation: heroLift var(--dur-entrance) var(--ease-out-expo) both;
+  animation-delay: 380ms;
+}
+
+.ctaPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ink);
+  color: var(--ink-onAccent);
+  padding: 14px 22px 14px 22px;
+  border-radius: var(--r-3);
+  font-weight: 500;
+  font-size: var(--text-body-sm);
+  letter-spacing: -0.005em;
+  transition:
+    background var(--dur-base) var(--ease-out-quart),
+    transform var(--dur-base) var(--ease-out-quart);
+  will-change: transform;
+}
+
+.ctaPrimary:hover {
+  background: var(--accent-deep);
+  transform: translateY(-1px);
+}
+
+.ctaPrimary:active {
+  transform: translateY(0);
+}
+
+.ctaPrimary svg {
+  transition: transform var(--dur-base) var(--ease-out-quart);
+}
+
+.ctaPrimary:hover svg {
+  transform: translateX(3px);
+}
+
+.ctaSecondary {
+  position: relative;
+  font-size: var(--text-body-sm);
+  color: var(--ink-2);
+  padding: 4px 2px 4px 2px;
+  border-bottom: 1px solid var(--hairline-strong);
+  border-radius: 0;
+  transition:
+    color var(--dur-fast) var(--ease-out-quart),
+    border-color var(--dur-fast) var(--ease-out-quart);
+}
+
+.ctaSecondary:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.ctaSecondary:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 4px;
+  border-radius: var(--r-2);
+}
+
+.specStrip {
+  margin: var(--space-7) 0 0;
+  padding-top: var(--space-5);
+  border-top: var(--border);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  animation: heroLift var(--dur-entrance) var(--ease-out-expo) both;
+  animation-delay: 480ms;
+}
+
+.specItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.specItem dt {
+  margin: 0;
+}
+
+.specValue {
+  margin: 0;
+  font-size: var(--text-body-sm);
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.demoCol {
+  position: relative;
+  min-width: 0;
+  animation: heroFrame var(--dur-entrance) var(--ease-out-expo) both;
+  animation-delay: 540ms;
+}
